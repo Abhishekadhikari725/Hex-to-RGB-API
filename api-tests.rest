@@ -1,0 +1,75 @@
+### Get API Information
+GET http://localhost:3000/
+
+###
+
+### Convert hex to RGB via GET (with #)
+GET http://localhost:3000/api/convert/%23FF5733
+
+###
+
+### Convert hex to RGB via GET (without #)
+GET http://localhost:3000/api/convert/FF5733
+
+###
+
+### Convert 3-digit hex shorthand
+GET http://localhost:3000/api/convert/F53
+
+###
+
+### Convert black color
+GET http://localhost:3000/api/convert/000000
+
+###
+
+### Convert white color
+GET http://localhost:3000/api/convert/FFFFFF
+
+###
+
+### Invalid hex color (should return 400)
+GET http://localhost:3000/api/convert/GGGGGG
+
+###
+
+### Convert hex to RGB via POST
+POST http://localhost:3000/api/convert
+Content-Type: application/json
+
+{
+  "hex": "#FF5733"
+}
+
+###
+
+### Convert hex to RGB via POST (without #)
+POST http://localhost:3000/api/convert
+Content-Type: application/json
+
+{
+  "hex": "00FF00"
+}
+
+###
+
+### Invalid POST request (missing hex)
+POST http://localhost:3000/api/convert
+Content-Type: application/json
+
+{}
+
+###
+
+### Invalid POST request (invalid hex)
+POST http://localhost:3000/api/convert
+Content-Type: application/json
+
+{
+  "hex": "ZZZZZZ"
+}
+
+###
+
+### Test 404 handler
+GET http://localhost:3000/api/nonexistent
