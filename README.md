@@ -205,11 +205,7 @@ The project includes:
 - `FF` → Error: Invalid hex color code
 - Empty string → Error: Invalid hex color code
 
-## 📄 License
-
-ISC
-
-## 👤 Author
+## Author
 
 Abhishek Adhikari
 
